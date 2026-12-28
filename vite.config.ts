@@ -5,7 +5,7 @@ import path from "path";
 export default defineConfig(({ mode }) => ({
   base: './', // Use relative paths for all assets
   server: {
-    host: "::",
+    host: "localhost",
     port: 8080,
   },
   plugins: [
